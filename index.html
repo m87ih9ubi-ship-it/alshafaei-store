@@ -51,7 +51,7 @@
 :root{
   --bg:#F9FAFB; --surface:#fff; --alt:#F5F5F3; --alt2:#F5F5F5; --line:#E5E7EB;
   --ink:#111318; --ink2:#3F4348; --muted:#777B80;
-  --gold:#C8A96A; --gold2:#9C7F44; --green:#155B46; --mint:#10DFA0;
+  --gold:#155B46; --gold2:#155B46; --green:#155B46; --mint:#10DFA0;
   --r-card:16px; --r-btn:12px; --r-pill:999px;
   --shadow:0 1px 2px rgba(17,19,24,.05),0 14px 34px -22px rgba(17,19,24,.3);
   --maxw:1240px;
@@ -85,7 +85,7 @@ svg{width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:1.6;stroke
 .nav.is-stuck{border-bottom-color:var(--line);box-shadow:0 6px 24px -20px rgba(17,19,24,.5)}
 .nav__inner{display:flex;align-items:center;gap:26px;min-height:72px}
 .brand{display:inline-flex;align-items:center;gap:11px;flex:0 0 auto}
-.brand__mark{width:38px;height:38px;border-radius:11px;background:var(--ink);color:var(--gold);display:grid;place-items:center;font-size:18px;font-weight:700;letter-spacing:0}
+.brand__mark{width:38px;height:38px;border-radius:11px;background:var(--ink);color:var(--mint);display:grid;place-items:center;font-size:18px;font-weight:700;letter-spacing:0}
 .brand__text{display:flex;flex-direction:column;line-height:1.15}
 .brand__ar{font-size:18px;font-weight:700;letter-spacing:-.01em}
 .brand__en{font-size:8.5px;letter-spacing:.22em;color:var(--muted);text-transform:uppercase;margin-top:3px}
@@ -116,7 +116,7 @@ svg{width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:1.6;stroke
 /* ---- buttons ---- */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:var(--r-btn);padding:13px 28px;font-size:13.5px;font-weight:700;transition:.22s;border:1px solid transparent;white-space:nowrap}
 .btn--gold{background:var(--ink);color:#fff}
-.btn--gold:hover{background:#20242b;transform:translateY(-1px)}
+.btn--gold:hover{background:var(--green);transform:translateY(-1px)}
 .btn--ghost{background:var(--surface);color:var(--ink);border-color:var(--line)}
 .btn--ghost:hover{border-color:var(--ink);background:var(--surface)}
 .btn--sm{padding:9px 18px;font-size:12.5px;border-radius:10px}
@@ -215,7 +215,7 @@ svg{width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:1.6;stroke
 .card:hover .card__media img{transform:scale(1.045)}
 .badge{position:absolute;top:8px;inset-inline-end:8px;background:var(--surface);color:var(--green);font-size:9.5px;font-weight:700;padding:4px 9px;border-radius:var(--r-pill);box-shadow:0 1px 4px rgba(17,19,24,.12)}
 .card__quick{position:absolute;bottom:8px;inset-inline-start:8px;background:var(--ink);color:#fff;border-radius:var(--r-pill);padding:6px 13px;font-size:10.5px;font-weight:700;box-shadow:0 6px 16px -10px rgba(17,19,24,.9);transition:.22s;opacity:.94}
-.card:hover .card__quick,.card:focus-within .card__quick{opacity:1;background:var(--gold2)}
+.card:hover .card__quick,.card:focus-within .card__quick{opacity:1;background:var(--green)}
 .card__body{display:flex;flex-direction:column;gap:7px;padding:0 3px 4px}
 .card__cat{font-size:9.5px;letter-spacing:.14em;color:var(--muted);text-transform:uppercase}
 .card__title{font-size:13px;font-weight:700;line-height:1.5;min-height:2.9em}
@@ -234,11 +234,11 @@ svg{width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:1.6;stroke
 .offers{background:var(--ink);color:#fff;padding:76px 0}
 .offers .eyebrow{color:rgba(255,255,255,.55)}
 .offers .sec-title{color:#fff}
-.offers .sec-title em{color:var(--gold)}
+.offers .sec-title em{color:var(--mint)}
 .offers .sec-head p{color:rgba(255,255,255,.6)}
 .offers__grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 .offer{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:var(--r-card);padding:26px}
-.offer__k{display:inline-block;font-size:10px;letter-spacing:.16em;color:var(--gold);border:1px solid rgba(200,169,106,.4);border-radius:var(--r-pill);padding:3px 10px}
+.offer__k{display:inline-block;font-size:10px;letter-spacing:.16em;color:var(--mint);border:1px solid rgba(16,223,160,.35);border-radius:var(--r-pill);padding:3px 10px}
 .offer h3{font-size:19px;font-weight:700;margin:14px 0 8px}
 .offer p{font-size:13.5px;color:rgba(255,255,255,.62);line-height:1.9}
 .offer__hint{display:inline-block;margin-top:18px;font-size:11px;color:rgba(255,255,255,.45);border-top:1px dashed rgba(255,255,255,.2);padding-top:12px;width:100%}
@@ -272,14 +272,14 @@ svg{width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:1.6;stroke
 /* ---- footer ---- */
 .foot{background:var(--ink);color:rgba(255,255,255,.68);padding-top:56px}
 .foot__grid{display:grid;grid-template-columns:1.4fr 1fr 1.2fr;gap:40px;padding-bottom:44px}
-.foot .brand__mark{background:rgba(255,255,255,.08);color:var(--gold)}
+.foot .brand__mark{background:rgba(255,255,255,.08);color:var(--mint)}
 .foot .brand__ar{color:#fff}
 .foot .brand__en{color:rgba(255,255,255,.4)}
 .foot p{font-size:12.5px;line-height:2}
 .foot h4{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.45);margin-bottom:14px;font-weight:600}
 .foot ul li{margin-bottom:9px}
 .foot ul a{font-size:13px;color:rgba(255,255,255,.7);transition:.2s}
-.foot ul a:hover{color:var(--gold)}
+.foot ul a:hover{color:var(--mint)}
 .foot__bottom{border-top:1px solid rgba(255,255,255,.1);padding:18px 0;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:11.5px;color:rgba(255,255,255,.45)}
 @media(max-width:820px){.foot__grid{grid-template-columns:1fr 1fr;gap:28px}}
 @media(max-width:520px){.foot__grid{grid-template-columns:1fr}}
@@ -400,7 +400,7 @@ svg{width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:1.6;stroke
         <div>
           <span class="eyebrow">الأقسام</span>
           <h2 class="sec-title">اختر <em>أسلوبك</em></h2>
-          <p>كل اللي تحتاجه لإطلالة كاملة: هودي أو سويت شيرت، بولو، جاكيت، وبنطال جينز — بأسعار على قد الإيد.</p>
+          <p>جواكيت جلد وبافر ودنيم، هوديز وسويت شيرت، تيشيرتات، وبناطيل جينز — كله في مكان واحد.</p>
         </div>
         <a class="btn btn--ghost btn--sm" href="#products">شوف كل المنتجات</a>
       </div>
@@ -423,18 +423,10 @@ svg{width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:1.6;stroke
           </span>
         </a>
         <a class="cat reveal" href="#products" data-jump="jackets">
-          <img src="assets/c-jackets.webp" alt="قسم الجواكت" width="600" height="800" loading="lazy">
+          <img src="assets/c-jackets.webp" alt="قسم الجواكيت" width="600" height="800" loading="lazy">
           <span class="cat__shade"></span>
           <span class="cat__body">
-            <span><h3>جواكت</h3><small>JACKETS</small></span>
-            <span class="cat__arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M19 12H5M11 18l-6-6 6-6"/></svg></span>
-          </span>
-        </a>
-        <a class="cat reveal" href="#products" data-jump="jeans">
-          <img src="assets/c-jeans.webp" alt="قسم الجينز والبناطيل" width="600" height="800" loading="lazy">
-          <span class="cat__shade"></span>
-          <span class="cat__body">
-            <span><h3>جينز وبناطيل</h3><small>DENIM</small></span>
+            <span><h3>جواكيت</h3><small>JACKETS</small></span>
             <span class="cat__arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M19 12H5M11 18l-6-6 6-6"/></svg></span>
           </span>
         </a>
@@ -443,6 +435,14 @@ svg{width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:1.6;stroke
           <span class="cat__shade"></span>
           <span class="cat__body">
             <span><h3>تيشيرتات</h3><small>T-SHIRTS</small></span>
+            <span class="cat__arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M19 12H5M11 18l-6-6 6-6"/></svg></span>
+          </span>
+        </a>
+        <a class="cat reveal" href="#products" data-jump="jeans">
+          <img src="assets/c-jeans.webp" alt="قسم البناطيل والجينز" width="600" height="800" loading="lazy">
+          <span class="cat__shade"></span>
+          <span class="cat__body">
+            <span><h3>بناطيل وجينز</h3><small>PANTS</small></span>
             <span class="cat__arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M19 12H5M11 18l-6-6 6-6"/></svg></span>
           </span>
         </a>
@@ -456,18 +456,18 @@ svg{width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:1.6;stroke
         <div>
           <span class="eyebrow">المنتجات المميزة</span>
           <h2 class="sec-title">قطع <em>مختارة</em> بعناية</h2>
-          <p>دوس على القسم اللي يهمك، أو اكتب اسم القطعة في البحث.</p>
+          <p>نفس تقسيمة المتجر: جواكيت، هوديز وسويت شيرت، تيشيرتات، بناطيل وجينز، وبولو.</p>
         </div>
       </div>
 
       <div class="tools reveal">
         <div class="chips" role="group" aria-label="فلترة حسب القسم">
           <button class="chip is-on" type="button" data-filter="all">الكل</button>
+          <button class="chip" type="button" data-filter="jackets">جواكيت</button>
           <button class="chip" type="button" data-filter="hoodies">هوديز</button>
-          <button class="chip" type="button" data-filter="polos">بولو</button>
-          <button class="chip" type="button" data-filter="jackets">جواكت</button>
-          <button class="chip" type="button" data-filter="jeans">جينز</button>
           <button class="chip" type="button" data-filter="tees">تيشيرتات</button>
+          <button class="chip" type="button" data-filter="jeans">جينز</button>
+          <button class="chip" type="button" data-filter="polos">بولو</button>
         </div>
         <div class="search">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
@@ -479,260 +479,257 @@ svg{width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:1.6;stroke
       <p class="result-count" id="count" aria-live="polite">18 منتج</p>
 
       <div class="grid" id="grid">
-        <article class="card reveal" data-cat="hoodies" data-key="هودي أوفر سايز كريمي hoodies">
+        <article class="card reveal" data-cat="jackets" data-key="جاكيت رجالي جلد — أسود jackets">
           <div class="card__media">
-            <img src="assets/p-hoodie-cream.webp" alt="هودي أوفر سايز كريمي" width="900" height="1125" loading="lazy">
-            <span class="badge">جديد</span>
-            <button class="card__quick" type="button" data-name="هودي أوفر سايز كريمي" data-cat="هوديز" data-price="590">اطلب الآن</button>
-          </div>
-          <div class="card__body">
-            <p class="card__cat">هوديز</p>
-            <h3 class="card__title">هودي أوفر سايز كريمي</h3>
-            <div class="card__meta">
-              <span class="price">590 ج.م <em>سعر تجريبي</em></span>
-              <span class="sizes"><i>M</i><i>L</i><i>XL</i><i>XXL</i></span>
-            </div>
-          </div>
-        </article>
-        <article class="card reveal" data-cat="hoodies" data-key="هودي بني بقلنسوة hoodies">
-          <div class="card__media">
-            <img src="assets/p-hoodie-brown.webp" alt="هودي بني بقلنسوة" width="900" height="1125" loading="lazy">
+            <img src="assets/p-jacket-leather.webp" alt="جاكيت رجالي جلد — أسود" width="900" height="1125" loading="lazy">
             <span class="badge">الأكثر طلبًا</span>
-            <button class="card__quick" type="button" data-name="هودي بني بقلنسوة" data-cat="هوديز" data-price="650">اطلب الآن</button>
+            <button class="card__quick" type="button" data-name="جاكيت رجالي جلد — أسود" data-cat="جواكيت" data-price="700">اطلب الآن</button>
           </div>
           <div class="card__body">
-            <p class="card__cat">هوديز</p>
-            <h3 class="card__title">هودي بني بقلنسوة</h3>
-            <div class="card__meta">
-              <span class="price">650 ج.م <em>سعر تجريبي</em></span>
-              <span class="sizes"><i>M</i><i>L</i><i>XL</i><i>XXL</i></span>
-            </div>
-          </div>
-        </article>
-        <article class="card reveal" data-cat="hoodies" data-key="هودي رمادي كاجوال hoodies">
-          <div class="card__media">
-            <img src="assets/p-hoodie-grey.webp" alt="هودي رمادي كاجوال" width="900" height="1125" loading="lazy">
-            <button class="card__quick" type="button" data-name="هودي رمادي كاجوال" data-cat="هوديز" data-price="550">اطلب الآن</button>
-          </div>
-          <div class="card__body">
-            <p class="card__cat">هوديز</p>
-            <h3 class="card__title">هودي رمادي كاجوال</h3>
-            <div class="card__meta">
-              <span class="price">550 ج.م <em>سعر تجريبي</em></span>
-              <span class="sizes"><i>M</i><i>L</i><i>XL</i></span>
-            </div>
-          </div>
-        </article>
-        <article class="card reveal" data-cat="hoodies" data-key="هودي أصفر بطبعة hoodies">
-          <div class="card__media">
-            <img src="assets/p-hoodie-yellow.webp" alt="هودي أصفر بطبعة" width="900" height="1125" loading="lazy">
-            <button class="card__quick" type="button" data-name="هودي أصفر بطبعة" data-cat="هوديز" data-price="700">اطلب الآن</button>
-          </div>
-          <div class="card__body">
-            <p class="card__cat">هوديز</p>
-            <h3 class="card__title">هودي أصفر بطبعة</h3>
+            <p class="card__cat">جواكيت</p>
+            <h3 class="card__title">جاكيت رجالي جلد — أسود</h3>
             <div class="card__meta">
               <span class="price">700 ج.م <em>سعر تجريبي</em></span>
-              <span class="sizes"><i>M</i><i>L</i><i>XL</i></span>
+              <span class="sizes"><i>XL</i><i>L</i><i>M</i></span>
             </div>
           </div>
         </article>
-        <article class="card reveal" data-cat="hoodies" data-key="هودي أسود سادة hoodies">
+        <article class="card reveal" data-cat="jackets" data-key="جاكيت رجالي دنيم — أزرق jackets">
           <div class="card__media">
-            <img src="assets/p-hoodie-black.webp" alt="هودي أسود سادة" width="900" height="1125" loading="lazy">
-            <button class="card__quick" type="button" data-name="هودي أسود سادة" data-cat="هوديز" data-price="600">اطلب الآن</button>
+            <img src="assets/p-jacket-denim.webp" alt="جاكيت رجالي دنيم — أزرق" width="900" height="1125" loading="lazy">
+            <button class="card__quick" type="button" data-name="جاكيت رجالي دنيم — أزرق" data-cat="جواكيت" data-price="750">اطلب الآن</button>
           </div>
           <div class="card__body">
-            <p class="card__cat">هوديز</p>
-            <h3 class="card__title">هودي أسود سادة</h3>
+            <p class="card__cat">جواكيت</p>
+            <h3 class="card__title">جاكيت رجالي دنيم — أزرق</h3>
             <div class="card__meta">
-              <span class="price">600 ج.م <em>سعر تجريبي</em></span>
-              <span class="sizes"><i>M</i><i>L</i><i>XL</i><i>XXL</i></span>
+              <span class="price">750 ج.م <em>سعر تجريبي</em></span>
+              <span class="sizes"><i>XL</i><i>L</i><i>M</i></span>
             </div>
           </div>
         </article>
-        <article class="card reveal" data-cat="hoodies" data-key="سويت شيرت أسود hoodies">
+        <article class="card reveal" data-cat="jackets" data-key="جاكيت رجالي بافر — أسود jackets">
           <div class="card__media">
-            <img src="assets/p-sweatshirt-black.webp" alt="سويت شيرت أسود" width="900" height="1125" loading="lazy">
-            <button class="card__quick" type="button" data-name="سويت شيرت أسود" data-cat="هوديز" data-price="520">اطلب الآن</button>
+            <img src="assets/p-puffer-black.webp" alt="جاكيت رجالي بافر — أسود" width="900" height="1125" loading="lazy">
+            <button class="card__quick" type="button" data-name="جاكيت رجالي بافر — أسود" data-cat="جواكيت" data-price="900">اطلب الآن</button>
           </div>
           <div class="card__body">
-            <p class="card__cat">هوديز</p>
-            <h3 class="card__title">سويت شيرت أسود</h3>
-            <div class="card__meta">
-              <span class="price">520 ج.م <em>سعر تجريبي</em></span>
-              <span class="sizes"><i>M</i><i>L</i><i>XL</i></span>
-            </div>
-          </div>
-        </article>
-
-        <article class="card reveal" data-cat="polos" data-key="بولو أسود بخط أبيض polos">
-          <div class="card__media">
-            <img src="assets/p-polo-black.webp" alt="بولو أسود بخط أبيض" width="900" height="1125" loading="lazy">
-            <button class="card__quick" type="button" data-name="بولو أسود بخط أبيض" data-cat="بولو" data-price="320">اطلب الآن</button>
-          </div>
-          <div class="card__body">
-            <p class="card__cat">بولو</p>
-            <h3 class="card__title">بولو أسود بخط أبيض</h3>
-            <div class="card__meta">
-              <span class="price">320 ج.م <em>سعر تجريبي</em></span>
-              <span class="sizes"><i>S</i><i>M</i><i>L</i><i>XL</i></span>
-            </div>
-          </div>
-        </article>
-        <article class="card reveal" data-cat="polos" data-key="بولو أسود كلاسيك polos">
-          <div class="card__media">
-            <img src="assets/p-polo-classic.webp" alt="بولو أسود كلاسيك" width="900" height="1125" loading="lazy">
-            <button class="card__quick" type="button" data-name="بولو أسود كلاسيك" data-cat="بولو" data-price="300">اطلب الآن</button>
-          </div>
-          <div class="card__body">
-            <p class="card__cat">بولو</p>
-            <h3 class="card__title">بولو أسود كلاسيك</h3>
-            <div class="card__meta">
-              <span class="price">300 ج.م <em>سعر تجريبي</em></span>
-              <span class="sizes"><i>S</i><i>M</i><i>L</i><i>XL</i></span>
-            </div>
-          </div>
-        </article>
-        <article class="card reveal" data-cat="jackets" data-key="جاكيت بافر أسود jackets">
-          <div class="card__media">
-            <img src="assets/p-puffer-black.webp" alt="جاكيت بافر أسود" width="900" height="1125" loading="lazy">
-            <button class="card__quick" type="button" data-name="جاكيت بافر أسود" data-cat="جواكت" data-price="900">اطلب الآن</button>
-          </div>
-          <div class="card__body">
-            <p class="card__cat">جواكت</p>
-            <h3 class="card__title">جاكيت بافر أسود</h3>
+            <p class="card__cat">جواكيت</p>
+            <h3 class="card__title">جاكيت رجالي بافر — أسود</h3>
             <div class="card__meta">
               <span class="price">900 ج.م <em>سعر تجريبي</em></span>
-              <span class="sizes"><i>M</i><i>L</i><i>XL</i></span>
+              <span class="sizes"><i>XL</i><i>L</i><i>M</i></span>
             </div>
           </div>
         </article>
-        <article class="card reveal" data-cat="jackets" data-key="جاكيت بافر زيتي jackets">
+        <article class="card reveal" data-cat="jackets" data-key="جاكيت رجالي بافر — زيتي jackets">
           <div class="card__media">
-            <img src="assets/p-puffer-olive.webp" alt="جاكيت بافر زيتي" width="900" height="1125" loading="lazy">
-            <button class="card__quick" type="button" data-name="جاكيت بافر زيتي" data-cat="جواكت" data-price="850">اطلب الآن</button>
+            <img src="assets/p-puffer-olive.webp" alt="جاكيت رجالي بافر — زيتي" width="900" height="1125" loading="lazy">
+            <button class="card__quick" type="button" data-name="جاكيت رجالي بافر — زيتي" data-cat="جواكيت" data-price="850">اطلب الآن</button>
           </div>
           <div class="card__body">
-            <p class="card__cat">جواكت</p>
-            <h3 class="card__title">جاكيت بافر زيتي</h3>
+            <p class="card__cat">جواكيت</p>
+            <h3 class="card__title">جاكيت رجالي بافر — زيتي</h3>
             <div class="card__meta">
               <span class="price">850 ج.م <em>سعر تجريبي</em></span>
-              <span class="sizes"><i>M</i><i>L</i><i>XL</i></span>
+              <span class="sizes"><i>XL</i><i>L</i><i>M</i></span>
             </div>
           </div>
         </article>
-        <article class="card reveal" data-cat="jackets" data-key="جاكيت بافر نبيتي jackets">
+        <article class="card reveal" data-cat="jackets" data-key="جاكيت رجالي بافر — عنابي jackets">
           <div class="card__media">
-            <img src="assets/p-puffer-burgundy.webp" alt="جاكيت بافر نبيتي" width="900" height="1125" loading="lazy">
-            <span class="badge">جديد</span>
-            <button class="card__quick" type="button" data-name="جاكيت بافر نبيتي" data-cat="جواكت" data-price="880">اطلب الآن</button>
+            <img src="assets/p-puffer-burgundy.webp" alt="جاكيت رجالي بافر — عنابي" width="900" height="1125" loading="lazy">
+            <button class="card__quick" type="button" data-name="جاكيت رجالي بافر — عنابي" data-cat="جواكيت" data-price="880">اطلب الآن</button>
           </div>
           <div class="card__body">
-            <p class="card__cat">جواكت</p>
-            <h3 class="card__title">جاكيت بافر نبيتي</h3>
+            <p class="card__cat">جواكيت</p>
+            <h3 class="card__title">جاكيت رجالي بافر — عنابي</h3>
             <div class="card__meta">
               <span class="price">880 ج.م <em>سعر تجريبي</em></span>
-              <span class="sizes"><i>M</i><i>L</i><i>XL</i></span>
+              <span class="sizes"><i>XL</i><i>L</i><i>M</i></span>
             </div>
           </div>
         </article>
-        <article class="card reveal" data-cat="jackets" data-key="جاكيت دنيم jackets">
+        <article class="card reveal" data-cat="hoodies" data-key="هودي رجالي قصات — أسود hoodies">
           <div class="card__media">
-            <img src="assets/p-jacket-denim.webp" alt="جاكيت دنيم" width="900" height="1125" loading="lazy">
-            <button class="card__quick" type="button" data-name="جاكيت دنيم" data-cat="جواكت" data-price="700">اطلب الآن</button>
+            <img src="assets/p-hoodie-black.webp" alt="هودي رجالي قصات — أسود" width="900" height="1125" loading="lazy">
+            <span class="badge">جديد</span>
+            <button class="card__quick" type="button" data-name="هودي رجالي قصات — أسود" data-cat="هوديز" data-price="600">اطلب الآن</button>
           </div>
           <div class="card__body">
-            <p class="card__cat">جواكت</p>
-            <h3 class="card__title">جاكيت دنيم</h3>
+            <p class="card__cat">هوديز</p>
+            <h3 class="card__title">هودي رجالي قصات — أسود</h3>
+            <div class="card__meta">
+              <span class="price">600 ج.م <em>سعر تجريبي</em></span>
+              <span class="sizes"><i>XL</i><i>L</i><i>M</i></span>
+            </div>
+          </div>
+        </article>
+        <article class="card reveal" data-cat="hoodies" data-key="هودي رجالي أوفر سايز — كريمي hoodies">
+          <div class="card__media">
+            <img src="assets/p-hoodie-cream.webp" alt="هودي رجالي أوفر سايز — كريمي" width="900" height="1125" loading="lazy">
+            <button class="card__quick" type="button" data-name="هودي رجالي أوفر سايز — كريمي" data-cat="هوديز" data-price="590">اطلب الآن</button>
+          </div>
+          <div class="card__body">
+            <p class="card__cat">هوديز</p>
+            <h3 class="card__title">هودي رجالي أوفر سايز — كريمي</h3>
+            <div class="card__meta">
+              <span class="price">590 ج.م <em>سعر تجريبي</em></span>
+              <span class="sizes"><i>XXL</i><i>XL</i><i>L</i><i>M</i></span>
+            </div>
+          </div>
+        </article>
+        <article class="card reveal" data-cat="hoodies" data-key="هودي رجالي — بني hoodies">
+          <div class="card__media">
+            <img src="assets/p-hoodie-brown.webp" alt="هودي رجالي — بني" width="900" height="1125" loading="lazy">
+            <button class="card__quick" type="button" data-name="هودي رجالي — بني" data-cat="هوديز" data-price="650">اطلب الآن</button>
+          </div>
+          <div class="card__body">
+            <p class="card__cat">هوديز</p>
+            <h3 class="card__title">هودي رجالي — بني</h3>
+            <div class="card__meta">
+              <span class="price">650 ج.م <em>سعر تجريبي</em></span>
+              <span class="sizes"><i>XXL</i><i>XL</i><i>L</i><i>M</i></span>
+            </div>
+          </div>
+        </article>
+        <article class="card reveal" data-cat="hoodies" data-key="هودي رجالي — رمادي hoodies">
+          <div class="card__media">
+            <img src="assets/p-hoodie-grey.webp" alt="هودي رجالي — رمادي" width="900" height="1125" loading="lazy">
+            <button class="card__quick" type="button" data-name="هودي رجالي — رمادي" data-cat="هوديز" data-price="550">اطلب الآن</button>
+          </div>
+          <div class="card__body">
+            <p class="card__cat">هوديز</p>
+            <h3 class="card__title">هودي رجالي — رمادي</h3>
+            <div class="card__meta">
+              <span class="price">550 ج.م <em>سعر تجريبي</em></span>
+              <span class="sizes"><i>XL</i><i>L</i><i>M</i></span>
+            </div>
+          </div>
+        </article>
+        <article class="card reveal" data-cat="hoodies" data-key="هودي رجالي — أصفر hoodies">
+          <div class="card__media">
+            <img src="assets/p-hoodie-yellow.webp" alt="هودي رجالي — أصفر" width="900" height="1125" loading="lazy">
+            <button class="card__quick" type="button" data-name="هودي رجالي — أصفر" data-cat="هوديز" data-price="700">اطلب الآن</button>
+          </div>
+          <div class="card__body">
+            <p class="card__cat">هوديز</p>
+            <h3 class="card__title">هودي رجالي — أصفر</h3>
             <div class="card__meta">
               <span class="price">700 ج.م <em>سعر تجريبي</em></span>
-              <span class="sizes"><i>M</i><i>L</i><i>XL</i></span>
+              <span class="sizes"><i>XL</i><i>L</i><i>M</i></span>
             </div>
           </div>
         </article>
-        <article class="card reveal" data-cat="jackets" data-key="جاكيت جلد أسود jackets">
+        <article class="card reveal" data-cat="hoodies" data-key="سويتشيرت رجالي مضلع — أسود hoodies">
           <div class="card__media">
-            <img src="assets/p-jacket-leather.webp" alt="جاكيت جلد أسود" width="900" height="1125" loading="lazy">
-            <button class="card__quick" type="button" data-name="جاكيت جلد أسود" data-cat="جواكت" data-price="900">اطلب الآن</button>
+            <img src="assets/p-sweatshirt-black.webp" alt="سويتشيرت رجالي مضلع — أسود" width="900" height="1125" loading="lazy">
+            <button class="card__quick" type="button" data-name="سويتشيرت رجالي مضلع — أسود" data-cat="هوديز" data-price="520">اطلب الآن</button>
           </div>
           <div class="card__body">
-            <p class="card__cat">جواكت</p>
-            <h3 class="card__title">جاكيت جلد أسود</h3>
+            <p class="card__cat">هوديز</p>
+            <h3 class="card__title">سويتشيرت رجالي مضلع — أسود</h3>
             <div class="card__meta">
-              <span class="price">900 ج.م <em>سعر تجريبي</em></span>
-              <span class="sizes"><i>M</i><i>L</i><i>XL</i></span>
+              <span class="price">520 ج.م <em>سعر تجريبي</em></span>
+              <span class="sizes"><i>XL</i><i>L</i><i>M</i></span>
             </div>
           </div>
         </article>
-        <article class="card reveal" data-cat="jeans" data-key="بنطال جينز فاتح jeans">
+        <article class="card reveal" data-cat="tees" data-key="تيشرت رجالي سادة — أسود tees">
           <div class="card__media">
-            <img src="assets/p-jeans-light.webp" alt="بنطال جينز فاتح" width="900" height="1125" loading="lazy">
-            <button class="card__quick" type="button" data-name="بنطال جينز فاتح" data-cat="جينز" data-price="400">اطلب الآن</button>
-          </div>
-          <div class="card__body">
-            <p class="card__cat">جينز</p>
-            <h3 class="card__title">بنطال جينز فاتح</h3>
-            <div class="card__meta">
-              <span class="price">400 ج.م <em>سعر تجريبي</em></span>
-              <span class="sizes"><i>30</i><i>32</i><i>34</i><i>36</i></span>
-            </div>
-          </div>
-        </article>
-        <article class="card reveal" data-cat="jeans" data-key="بنطال جينز غامق jeans">
-          <div class="card__media">
-            <img src="assets/p-jeans-dark.webp" alt="بنطال جينز غامق" width="900" height="1125" loading="lazy">
-            <button class="card__quick" type="button" data-name="بنطال جينز غامق" data-cat="جينز" data-price="450">اطلب الآن</button>
-          </div>
-          <div class="card__body">
-            <p class="card__cat">جينز</p>
-            <h3 class="card__title">بنطال جينز غامق</h3>
-            <div class="card__meta">
-              <span class="price">450 ج.م <em>سعر تجريبي</em></span>
-              <span class="sizes"><i>30</i><i>32</i><i>34</i><i>36</i></span>
-            </div>
-          </div>
-        </article>
-        <article class="card reveal" data-cat="jeans" data-key="بنطال جينز سليم jeans">
-          <div class="card__media">
-            <img src="assets/p-jeans-slim.webp" alt="بنطال جينز سليم" width="900" height="1125" loading="lazy">
-            <button class="card__quick" type="button" data-name="بنطال جينز سليم" data-cat="جينز" data-price="430">اطلب الآن</button>
-          </div>
-          <div class="card__body">
-            <p class="card__cat">جينز</p>
-            <h3 class="card__title">بنطال جينز سليم</h3>
-            <div class="card__meta">
-              <span class="price">430 ج.م <em>سعر تجريبي</em></span>
-              <span class="sizes"><i>30</i><i>32</i><i>34</i><i>36</i></span>
-            </div>
-          </div>
-        </article>
-
-        <article class="card reveal" data-cat="tees" data-key="تيشيرت قطن أسود tees">
-          <div class="card__media">
-            <img src="assets/p-tee-black.webp" alt="تيشيرت قطن أسود" width="900" height="1125" loading="lazy">
-            <button class="card__quick" type="button" data-name="تيشيرت قطن أسود" data-cat="تيشيرتات" data-price="200">اطلب الآن</button>
+            <img src="assets/p-tee-black.webp" alt="تيشرت رجالي سادة — أسود" width="900" height="1125" loading="lazy">
+            <button class="card__quick" type="button" data-name="تيشرت رجالي سادة — أسود" data-cat="تيشيرتات" data-price="200">اطلب الآن</button>
           </div>
           <div class="card__body">
             <p class="card__cat">تيشيرتات</p>
-            <h3 class="card__title">تيشيرت قطن أسود</h3>
+            <h3 class="card__title">تيشرت رجالي سادة — أسود</h3>
             <div class="card__meta">
               <span class="price">200 ج.م <em>سعر تجريبي</em></span>
-              <span class="sizes"><i>S</i><i>M</i><i>L</i><i>XL</i></span>
+              <span class="sizes"><i>XL</i><i>L</i><i>M</i><i>S</i></span>
             </div>
           </div>
         </article>
-        <article class="card reveal" data-cat="tees" data-key="تيشيرت قطن أبيض tees">
+        <article class="card reveal" data-cat="tees" data-key="تيشرت رجالي سادة — أبيض tees">
           <div class="card__media">
-            <img src="assets/p-tee-white.webp" alt="تيشيرت قطن أبيض" width="900" height="1125" loading="lazy">
-            <button class="card__quick" type="button" data-name="تيشيرت قطن أبيض" data-cat="تيشيرتات" data-price="180">اطلب الآن</button>
+            <img src="assets/p-tee-white.webp" alt="تيشرت رجالي سادة — أبيض" width="900" height="1125" loading="lazy">
+            <button class="card__quick" type="button" data-name="تيشرت رجالي سادة — أبيض" data-cat="تيشيرتات" data-price="180">اطلب الآن</button>
           </div>
           <div class="card__body">
             <p class="card__cat">تيشيرتات</p>
-            <h3 class="card__title">تيشيرت قطن أبيض</h3>
+            <h3 class="card__title">تيشرت رجالي سادة — أبيض</h3>
             <div class="card__meta">
               <span class="price">180 ج.م <em>سعر تجريبي</em></span>
-              <span class="sizes"><i>S</i><i>M</i><i>L</i><i>XL</i></span>
+              <span class="sizes"><i>XL</i><i>L</i><i>M</i><i>S</i></span>
+            </div>
+          </div>
+        </article>
+        <article class="card reveal" data-cat="polos" data-key="بولو رجالي — أسود polos">
+          <div class="card__media">
+            <img src="assets/p-polo-black.webp" alt="بولو رجالي — أسود" width="900" height="1125" loading="lazy">
+            <button class="card__quick" type="button" data-name="بولو رجالي — أسود" data-cat="بولو" data-price="320">اطلب الآن</button>
+          </div>
+          <div class="card__body">
+            <p class="card__cat">بولو</p>
+            <h3 class="card__title">بولو رجالي — أسود</h3>
+            <div class="card__meta">
+              <span class="price">320 ج.م <em>سعر تجريبي</em></span>
+              <span class="sizes"><i>XL</i><i>L</i><i>M</i><i>S</i></span>
+            </div>
+          </div>
+        </article>
+        <article class="card reveal" data-cat="polos" data-key="بولو رجالي كلاسيك polos">
+          <div class="card__media">
+            <img src="assets/p-polo-classic.webp" alt="بولو رجالي كلاسيك" width="900" height="1125" loading="lazy">
+            <button class="card__quick" type="button" data-name="بولو رجالي كلاسيك" data-cat="بولو" data-price="300">اطلب الآن</button>
+          </div>
+          <div class="card__body">
+            <p class="card__cat">بولو</p>
+            <h3 class="card__title">بولو رجالي كلاسيك</h3>
+            <div class="card__meta">
+              <span class="price">300 ج.م <em>سعر تجريبي</em></span>
+              <span class="sizes"><i>XL</i><i>L</i><i>M</i><i>S</i></span>
+            </div>
+          </div>
+        </article>
+        <article class="card reveal" data-cat="jeans" data-key="بنطولون جينز رجالي Relaxed Fit jeans">
+          <div class="card__media">
+            <img src="assets/p-jeans-light.webp" alt="بنطولون جينز رجالي Relaxed Fit" width="900" height="1125" loading="lazy">
+            <button class="card__quick" type="button" data-name="بنطولون جينز رجالي Relaxed Fit" data-cat="جينز" data-price="700">اطلب الآن</button>
+          </div>
+          <div class="card__body">
+            <p class="card__cat">جينز</p>
+            <h3 class="card__title">بنطولون جينز رجالي Relaxed Fit</h3>
+            <div class="card__meta">
+              <span class="price">700 ج.م <em>سعر تجريبي</em></span>
+              <span class="sizes"><i>36</i><i>34</i><i>32</i><i>30</i></span>
+            </div>
+          </div>
+        </article>
+        <article class="card reveal" data-cat="jeans" data-key="بنطولون جينز رجالي واید ليج jeans">
+          <div class="card__media">
+            <img src="assets/p-jeans-dark.webp" alt="بنطولون جينز رجالي واید ليج" width="900" height="1125" loading="lazy">
+            <button class="card__quick" type="button" data-name="بنطولون جينز رجالي واید ليج" data-cat="جينز" data-price="450">اطلب الآن</button>
+          </div>
+          <div class="card__body">
+            <p class="card__cat">جينز</p>
+            <h3 class="card__title">بنطولون جينز رجالي واید ليج</h3>
+            <div class="card__meta">
+              <span class="price">450 ج.م <em>سعر تجريبي</em></span>
+              <span class="sizes"><i>36</i><i>34</i><i>32</i><i>30</i></span>
+            </div>
+          </div>
+        </article>
+        <article class="card reveal" data-cat="jeans" data-key="بنطولون جينز رجالي سليم jeans">
+          <div class="card__media">
+            <img src="assets/p-jeans-slim.webp" alt="بنطولون جينز رجالي سليم" width="900" height="1125" loading="lazy">
+            <button class="card__quick" type="button" data-name="بنطولون جينز رجالي سليم" data-cat="جينز" data-price="430">اطلب الآن</button>
+          </div>
+          <div class="card__body">
+            <p class="card__cat">جينز</p>
+            <h3 class="card__title">بنطولون جينز رجالي سليم</h3>
+            <div class="card__meta">
+              <span class="price">430 ج.م <em>سعر تجريبي</em></span>
+              <span class="sizes"><i>36</i><i>34</i><i>32</i><i>30</i></span>
             </div>
           </div>
         </article>
